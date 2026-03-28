@@ -92,6 +92,31 @@ Users can upload a CSV file containing multiple connections for batch prediction
 
 ## 📁 Project Structure
 
+Smart-Guardian-NIDS/
+│
+├── app/                        # Main application (Streamlit)
+│   └── app.py                 # Streamlit UI (main interface)
+│
+├── models/                    # Trained models
+│   └── random_forest.pkl     # Your main model (best model)
+│
+├── data/                      # Sample data (NOT full dataset)
+│   └── sample_data.csv       # Example input for testing
+│
+├── notebooks/                 # Jupyter / Colab notebooks
+│   └── training.ipynb        # Model training notebook
+│
+├── src/                       # Core logic (optional but professional)
+│   ├── preprocessing.py
+│   ├── prediction.py
+│   └── utils.py
+│
+├── results/                   # Output examples
+│   └── predictions.png
+│
+├── requirements.txt           # Dependencies
+├── README.md                  # Project documentation
+└── .gitignore
 
 ---
 
