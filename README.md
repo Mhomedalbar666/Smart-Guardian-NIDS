@@ -14,6 +14,13 @@ It provides an interactive interface using **Streamlit**, allowing users to inpu
 
 ---
 
+## 🎥 Demo Video
+
+🔐 **Smart Guardian NIDS – Network Intrusion Detection System**
+
+▶️ [Click here to watch the demo](https://youtu.be/xbsa9lCXIEg)
+
+
 ## 🎯 Key Features
 - 🔍 Network intrusion detection using machine learning  
 - 📊 Attack classification (Probe, DoS, etc.)  
